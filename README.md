@@ -20,10 +20,10 @@ Create a new app in Django project
 Enter the code for admin.py and models.py
 
 ### STEP 4:
-Execute Django admin and create details for 10 books
+Execute Django admin and create details for 10 cars
 
 ## PROGRAM
-```
+```python
 from django.db import models
 from django.contrib import admin
 class  Car(models.Model):
